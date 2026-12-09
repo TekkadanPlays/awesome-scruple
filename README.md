@@ -20,7 +20,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Scruple Core](https://github.com/scruple-money/scruple) - Reference post-quantum (SQIsign + RandomX) UTXO node, CLI, and desktop wallet.
 - [Scruple Docs](https://docs.scruple.money) - Official documentation for nodes, mining, wallets, and RPC ([GitHub](https://github.com/scruple-money/scruple-docs)).
 - [Scruple Improvement Proposals (SIPs)](https://github.com/scruple-money/sips) - Design documents for protocol features, upgrades, and standards.
-- [Scruple Talk](https://github.com/scruple-money/scruple-talk) - Exclusive NIP-42/NIP-70 Nostr relay and web forum gated by 5,000 grains of Scruple.
+- [Scruple Talk](https://talk.scruple.money) - Exclusive NIP-42/NIP-70 Nostr relay and web forum gated by 5,000 grains of Scruple ([GitHub](https://github.com/scruple-money/scruple-talk)).
 - [Scruple Website](https://scruple.money) - Official site, [Whitepaper](https://scruple.money/whitepaper/), and [Protocol Spec](https://scruple.money/spec/) ([GitHub](https://github.com/scruple-money/scruple-web)).
 
 ## Wallets
