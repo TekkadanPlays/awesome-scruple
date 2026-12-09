@@ -4,7 +4,6 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Contents
 
-- [Official Links](#official-links)
 - [Wallets](#wallets)
 - [Exchanges](#exchanges)
 - [Mining Pools](#mining-pools)
@@ -12,16 +11,8 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Dashboards](#dashboards)
 - [Faucets](#faucets)
 - [Payment Gateways](#payment-gateways)
+- [Official Links](#official-links)
 - [Contributing](#contributing)
-
-## Official Links
-
-- [GitHub Organization](https://github.com/scruple-money) - All official Scruple repositories.
-- [Scruple Core](https://github.com/scruple-money/scruple) - Reference post-quantum (SQIsign + RandomX) UTXO node, CLI, and desktop wallet.
-- [Scruple Docs](https://docs.scruple.money) - Official documentation for nodes, mining, wallets, and RPC ([GitHub](https://github.com/scruple-money/scruple-docs)).
-- [Scruple Improvement Proposals (SIPs)](https://github.com/scruple-money/sips) - Design documents for protocol features, upgrades, and standards.
-- [Scruple Talk](https://talk.scruple.money) - Exclusive NIP-42/NIP-70 Nostr relay and web forum gated by 5,000 grains of Scruple ([GitHub](https://github.com/scruple-money/scruple-talk)).
-- [Scruple Website](https://scruple.money) - Official site, [Whitepaper](https://scruple.money/whitepaper/), and [Protocol Spec](https://scruple.money/spec/) ([GitHub](https://github.com/scruple-money/scruple-web)).
 
 ## Wallets
 
@@ -52,6 +43,15 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Payment Gateways
 
 - [ScruplePay](https://github.com/scruple-money/scruple-pay) - Official open-source, self-hosted payment processor and checkout server for Scruple (`XSL`).
+
+## Official Links
+
+- [GitHub Organization](https://github.com/scruple-money) - All official Scruple repositories.
+- [Scruple Core](https://github.com/scruple-money/scruple) - Reference post-quantum (SQIsign + RandomX) UTXO node, CLI, and desktop wallet.
+- [Scruple Docs](https://docs.scruple.money) - Official documentation for nodes, mining, wallets, and RPC ([GitHub](https://github.com/scruple-money/scruple-docs)).
+- [Scruple Improvement Proposals (SIPs)](https://github.com/scruple-money/sips) - Design documents for protocol features, upgrades, and standards.
+- [Scruple Talk](https://talk.scruple.money) - Exclusive NIP-42/NIP-70 Nostr relay and web forum gated by 5,000 grains of Scruple ([GitHub](https://github.com/scruple-money/scruple-talk)).
+- [Scruple Website](https://scruple.money) - Official site, [Whitepaper](https://scruple.money/whitepaper/), and [Protocol Spec](https://scruple.money/spec/) ([GitHub](https://github.com/scruple-money/scruple-web)).
 
 ## Contributing
 
