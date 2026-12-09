@@ -11,6 +11,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Dashboards](#dashboards)
 - [Faucets](#faucets)
 - [Payment Gateways](#payment-gateways)
+- [Self-Hosted Packages](#self-hosted-packages)
 - [Official Links](#official-links)
 - [Contributing](#contributing)
 
@@ -43,6 +44,11 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Payment Gateways
 
 - [ScruplePay](https://github.com/scruple-money/scruple-pay) - Official open-source, self-hosted payment processor and checkout server for Scruple (`XSL`).
+
+## Self-Hosted Packages
+
+- [Scruple for StartOS](https://github.com/TurkeyNostr/scruple-startos) - Community-maintained [StartOS](https://start9.com) package: full node with a browser-streamed desktop wallet GUI (KasmVNC), one-click install and automatic backups on Start9 servers, optional LAN mining gateway.
+- [Scruple for Umbrel](https://github.com/TurkeyNostr/scruple-umbrel) - The same node and wallet GUI as a Docker Compose app for umbrelOS (x86_64), with first-run web setup and optional LAN mining.
 
 ## Official Links
 
