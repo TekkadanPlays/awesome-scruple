@@ -1,0 +1,68 @@
+# Awesome Scruple
+
+A curated list of community projects, tools, and resources for the **Scruple (`XSL` / `℈`)** ecosystem.
+
+## Contents
+
+- [Official Links](#official-links)
+- [Wallets](#wallets)
+- [Exchanges](#exchanges)
+- [Mining Pools](#mining-pools)
+- [Block Explorers](#block-explorers)
+- [Dashboards](#dashboards)
+- [Faucets](#faucets)
+- [Payment Gateways](#payment-gateways)
+- [Contributing](#contributing)
+
+## Official Links
+
+- [GitHub Organization](https://github.com/scruple-money) - All official Scruple repositories.
+- [Scruple Core](https://github.com/scruple-money/scruple) - Reference post-quantum (SQIsign + RandomX) UTXO node, CLI, and desktop wallet.
+- [Scruple Docs](https://docs.scruple.money) - Official documentation for nodes, mining, wallets, and RPC ([GitHub](https://github.com/scruple-money/scruple-docs)).
+- [Scruple Improvement Proposals (SIPs)](https://github.com/scruple-money/sips) - Design documents for protocol features, upgrades, and standards.
+- [Scruple Talk](https://github.com/scruple-money/scruple-talk) - Exclusive NIP-42/NIP-70 Nostr relay and web forum gated by 5,000 grains of Scruple.
+- [Scruple Website](https://scruple.money) - Official site, [Whitepaper](https://scruple.money/whitepaper/), and [Protocol Spec](https://scruple.money/spec/) ([GitHub](https://github.com/scruple-money/scruple-web)).
+
+## Wallets
+
+- [Scruple Android](https://github.com/scruple-money/scruple-android) - Official non-custodial Android HD wallet, RandomX mobile miner, and JSON-RPC node manager.
+- [Scruple Core GUI & CLI](https://github.com/scruple-money/scruple) - Official desktop GUI and CLI wallet bundled with the full node.
+
+## Exchanges
+
+- [Scruplex](https://scruple.xyz) - Trade Scruple (`XSL`) for Bitcoin.
+
+## Mining Pools
+
+- [pool.mycelium.social](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
+- [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
+
+## Block Explorers
+
+- [Scruple Explorer](https://explorer.scruple.money) - Official mainnet (and `/testnet`) block explorer with live chain stats, mempool view, and address lookup ([GitHub](https://github.com/scruple-money/scruple-explorer)).
+
+## Dashboards
+
+- [Scruple Dashboard](https://scruple.hashboards.com/) - Live Scruple (`XSL`) network statistics including supply, blocks, mining, and mempool.
+
+## Faucets
+
+*Coming soon — PRs welcome!*
+
+## Payment Gateways
+
+- [ScruplePay](https://github.com/scruple-money/scruple-pay) - Official open-source, self-hosted payment processor and checkout server for Scruple (`XSL`).
+
+## Contributing
+
+Have a project or resource to share? Open a pull request adding your entry in the following format:
+
+```markdown
+- [Project Name](https://example.com) - Short description of what it does.
+```
+
+Please keep entries sorted alphabetically within each section and make sure links are active.
+
+---
+
+*Disclaimer: Projects listed here (outside of Official Links) are created and maintained by the community. Always do your own research before using third-party software or services.*
